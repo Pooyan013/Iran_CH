@@ -24,7 +24,7 @@ class PlaceSerializer(GeoFeatureModelSerializer):
             'created_at',
             'modified_at',
             'image',
-         )
+        )
         
 class CitySerializer(GeoFeatureModelSerializer):
     proximity = serializers.SerializerMethodField('get_proximity')
